@@ -8,7 +8,7 @@
   tasks:
     - name: Install SSH security settings
       ansible.builtin.copy:
-        dest: /etc/ssh/sshd.config.d/00-lab-hardening.conf
+        dest: /etc/ssh/sshd_config.d/00-lab-hardening.conf
         owner: root
         group: root
         mode: "0644"
@@ -18,10 +18,16 @@
           KbdInteractiveAuthentication no
           PermitRootLogin no
           MaxAuthTries 3
-        notify: Reload SSH
+      notify: Reload SSH
 
 
+    - name: Validate the complete SSH config
+      ansible.builtin.command: /usr/sbin/sshd -t
+      changed_when: false
+
+
+  handlers:
     - name: Reload SSH
       ansible.builtin.service:
         name: ssh
-        state: reloaded 
+        state: reloaded
