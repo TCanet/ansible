@@ -23,3 +23,5 @@ Now setting some firewall restrictions through ansible
 Completed playbook and testing of firewall configs
 
 Will now attempt actual Security Practices. SSH Hardening
+
+Created a conf file for southbound node
