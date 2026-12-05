@@ -1,0 +1,27 @@
+---
+- name: Harden SSH access
+  hosts: webservers
+  become: true
+  serial: 1
+
+
+  tasks:
+    - name: Install SSH security settings
+      ansible.builtin.copy:
+        dest: /etc/ssh/sshd.config.d/00-lab-hardening.conf
+        owner: root
+        group: root
+        mode: "0644"
+        content: |
+          PubkeyAuthentication yes
+          PasswordAuthentication no
+          KbdInteractiveAuthentication no
+          PermitRootLogin no
+          MaxAuthTries 3
+        notify: Reload SSH
+
+
+    - name: Reload SSH
+      ansible.builtin.service:
+        name: ssh
+        state: reloaded 
