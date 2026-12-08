@@ -36,3 +36,5 @@ commands did not run
 Problems: All commands did not run including restart nginx
 Cause: Input wrong directory for the command
 
+Secured copy the sudo Log file from client to control vm
+

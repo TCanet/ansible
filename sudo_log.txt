@@ -1,0 +1,27 @@
+Dec 08 05:33:15 web01 sudo[5755]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:33:56 web01 sudo[5788]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1000)
+Dec 08 05:33:56 web01 sudo[5788]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=root ; COMMAND=/usr/bin/chown root:root /etc/sudoers.d/supporttech
+Dec 08 05:33:56 web01 sudo[5788]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:34:20 web01 sudo[5797]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1000)
+Dec 08 05:34:20 web01 sudo[5797]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=root ; COMMAND=/usr/bin/chmod 0440 /etc/sudoers.d/supporttech
+Dec 08 05:34:20 web01 sudo[5797]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:34:27 web01 sudo[5805]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1000)
+Dec 08 05:34:27 web01 sudo[5805]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=root ; COMMAND=/usr/sbin/visudo -c
+Dec 08 05:34:27 web01 sudo[5805]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:36:18 web01 sudo[5816]: pam_unix(sudo-i:session): session opened for user supporttech(uid=1001) by client(uid=1000)
+Dec 08 05:36:18 web01 sudo[5816]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=supporttech ; COMMAND=/usr/bin/bash
+Dec 08 05:45:57 web01 sudo[5816]: pam_unix(sudo-i:session): session closed for user supporttech
+Dec 08 05:46:09 web01 sudo[5922]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1000)
+Dec 08 05:46:09 web01 sudo[5922]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=root ; COMMAND=/usr/sbin/visudo -f /etc/sudoers.d/supporttech
+Dec 08 05:46:20 web01 sudo[5922]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:46:31 web01 sudo[5931]: pam_unix(sudo-i:session): session opened for user supporttech(uid=1001) by client(uid=1000)
+Dec 08 05:46:31 web01 sudo[5931]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=supporttech ; COMMAND=/usr/bin/bash
+Dec 08 05:46:50 web01 sudo[5958]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1001)
+Dec 08 05:46:50 web01 sudo[5958]: supporttech : TTY=/dev/pts/1 ; PWD=/home/supporttech ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 08 05:46:50 web01 sudo[5958]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:47:31 web01 sudo[5931]: pam_unix(sudo-i:session): session closed for user supporttech
+Dec 08 05:48:05 web01 sudo[5987]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1000)
+Dec 08 05:48:05 web01 sudo[5987]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=root ; COMMAND=/usr/bin/journalctl -COMM=sudo --since 15 minutes ago --no-pager
+Dec 08 05:48:05 web01 sudo[5987]: pam_unix(sudo:session): session closed for user root
+Dec 08 05:48:14 web01 sudo[5992]: pam_unix(sudo:session): session opened for user root(uid=0) by client(uid=1000)
+Dec 08 05:48:14 web01 sudo[5992]: client : TTY=/dev/pts/0 ; PWD=/home/client ; USER=root ; COMMAND=/usr/bin/journalctl _COMM=sudo --since 15 minutes ago --no-pager
