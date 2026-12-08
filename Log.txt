@@ -25,3 +25,12 @@ Completed playbook and testing of firewall configs
 Will now attempt actual Security Practices. SSH Hardening
 
 Created a conf file for southbound node
+
+Practicing Least Privelege
+Created a user on the client vm: supporttech
+On main user created a file that allows strict access to the sudo restart nginx
+
+Attempted to run several commands to demonstrate least privelege on supporttech
+commands did not run
+
+Problems: All commands did not run including restart nginx
