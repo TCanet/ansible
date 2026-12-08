@@ -34,3 +34,5 @@ Attempted to run several commands to demonstrate least privelege on supporttech
 commands did not run
 
 Problems: All commands did not run including restart nginx
+Cause: Input wrong directory for the command
+
