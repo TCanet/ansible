@@ -38,3 +38,4 @@ Cause: Input wrong directory for the command
 
 Secured copy the sudo Log file from client to control vm
 
+Now doing patch management
